@@ -3,16 +3,16 @@
 * To help solidify my theme I asked and answered the following questions:
 
 1. **Where is this place in the world?**
-1. **What happened here recently?**
-1. **What is about to happen?**
+> Medieval Times after the Fall of Rome
 1. **What should the player be on the lookout for?**
-1. **What here is powerful or valuable?**
+> Typical Roman church architecture
 1. **Who’s really in control here?**
-1. **What here is not what it appears to be?**
-1. **From [Level Design for CombatLinks to an external site.](https://www.nextleveldesign.org/index.php?/content/nld-originals/level-design-for-combat-part-2-max-pears-r163/):**
+> Something Devine, it may be good or evil.
+1. What rooms do this area normally contain? 
+> 
+![image](https://user-images.githubusercontent.com/92752125/199376017-da4256ba-94a5-44a3-9b9b-66d7eacb31d0.png)  
 
-* What rooms do this area normally contain? 
-* [Where is the toilet?Links to an external site.](https://www.nextleveldesign.org/index.php?/content/articles/do-your-research-where%E2%80%99s-the-toilet-max-pears-r37/)
+
 * How do people interact with this location before the player arrives?
 * How does it connect to other spaces? 
 * What is its architectural style? 
