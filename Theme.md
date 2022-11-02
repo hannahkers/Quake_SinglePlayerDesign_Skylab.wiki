@@ -12,5 +12,6 @@ Something Devine, it may be good or evil.
 Here is an image with a typical Medieval Chuch layout  
 ![image](https://user-images.githubusercontent.com/92752125/199376017-da4256ba-94a5-44a3-9b9b-66d7eacb31d0.png)  
 
+## Custom WAD
 Below is a preview of the custom wad  
 ![image](https://user-images.githubusercontent.com/92752125/199376547-97271f53-f37a-4d5c-a590-092101c66b92.png)
