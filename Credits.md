@@ -1,7 +1,1 @@
-Below are the wads that I used textures from:
-
-[Quaddicted](https://www.quaddicted.com/files/wads/)
-* Artworks
-* VeniceWAD
-* Nature
-* Chicosruin
+All textures are from wads created by the lovely Makkon (https://twitter.com/makkon_art) From the "Tech" and "Concrete" wads.
