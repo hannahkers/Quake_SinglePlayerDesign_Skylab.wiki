@@ -1,4 +1,4 @@
-### Overview
+# Overview
 I took some time playing through Quake and researching the different enemies. I identified which ones would help enhance the theme and player experience throughout the level. The 3 main types of enemies are swarmers, melee, ranged, and heavy.
 
 ## Swarmer  
