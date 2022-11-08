@@ -10,14 +10,12 @@ The swarmer is a small, close-range enemy with low hit points. They tend to be m
 
 An enemy that runs up close and attacks the player with a weapon.
 
-## Ranged: Scrag  
-![image](https://user-images.githubusercontent.com/92752125/200641939-2ab72505-fcba-4505-a868-9760ea4fe482.png)  
+## Ranged: Scrag ![image](https://user-images.githubusercontent.com/92752125/200641939-2ab72505-fcba-4505-a868-9760ea4fe482.png)  
 
 
 An enemy that stands still and shoots at the player.
 
-## Heavy: Ogre  
-![image](https://user-images.githubusercontent.com/92752125/200641876-28691e8e-67e5-4521-9d58-13a0cfd75c69.png)  
+## Heavy: Ogre ![image](https://user-images.githubusercontent.com/92752125/200641876-28691e8e-67e5-4521-9d58-13a0cfd75c69.png)  
 
 
 A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.
