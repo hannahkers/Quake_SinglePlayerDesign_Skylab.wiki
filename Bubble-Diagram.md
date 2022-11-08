@@ -1,0 +1,1 @@
+For more info check out [Map Areas](https://github.com/hannahkers/Quake-Singleplayer-Map/wiki/Map-Areas).
