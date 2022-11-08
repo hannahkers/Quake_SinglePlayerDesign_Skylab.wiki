@@ -6,7 +6,8 @@ I took some time playing through Quake and researching the different enemies. I 
 
 The swarmer is a small, close-range enemy with low hit points. They tend to be more effective in groups(swarms).
 
-## Melee: Enforcer  
+## Melee: Enforcer ![image](https://user-images.githubusercontent.com/92752125/200642316-69f7c168-d3ca-4d51-8608-8e8ea97f347d.png)   
+
 
 An enemy that runs up close and attacks the player with a weapon.
 
