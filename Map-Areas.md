@@ -7,7 +7,7 @@ While brainstorming map areas, I worked to create several locations that fit int
 The player character starts in the patrol room. It sits above the hangar and entices the player to explore to reach that area. 
 
 ### Gameplay  
-No enemies will appear in this area at first, it will serve as an area for the player to get started and once they approach the door towards the armory, a single enemy will attack.
+No enemies will appear in this area at first, it will serve as an area for the player to get started and is safe.  
 
 ## 2. Armory
 ### Narrative  
@@ -21,7 +21,7 @@ New weapon and enemy swam will be taught here. The challenge will be low but wil
 This area will have a key and secret area.
 
 ### Gameplay  
-Sever
+Introduce melee enemies.
 
 ## 4. Briefing Room  
 ### Narrative  
@@ -35,13 +35,14 @@ Because this is a side room, no enemies reside here, just special loot.
 Ghosts of unsaved soldiers reside here. Lots of healing and shield can be found in this area.  
 
 ### Gameplay  
-
+Scrag enemies reside here.
 
 ## 6. Living Quarters  
 ### Narrative  
+Where the soldiers stay.  
 
 ### Gameplay  
-
+4 combat encounters, several side rooms in the living quarters with enemies.
 
 ## 7. Hangar  
 ### Narrative  
