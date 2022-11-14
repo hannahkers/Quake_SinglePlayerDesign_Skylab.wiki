@@ -2,7 +2,10 @@
 ![PatrolRoom](https://user-images.githubusercontent.com/92752125/201767025-55eb5d75-3082-4260-9322-b5b5bf297823.png)
 
 ### Walkthrough
-1.  
+1.  This is the very beginning of this map, the player starts in the patrol room. This room over looks the hangar and a button below in the hanger stands out and the player shoots it to open the door.  
+1. When the door opens the player is met by their first enemy, a melee ambush that the player can take down easily.  
+1. Once the enemy is defeated, the next door will open revealing a staircase.  
+1. The staircase leads the player to the next room, the armory.
 
 ## Area 2  
 ### Walkthrough
