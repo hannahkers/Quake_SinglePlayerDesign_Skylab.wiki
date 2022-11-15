@@ -8,5 +8,8 @@
 1. The staircase leads the player to the next room, the armory.
 
 ## Area 2  
+![LivingQuarters](https://user-images.githubusercontent.com/92752125/201994829-0e1fd9f4-f240-4a88-84fd-385de1a7b6bf.png)  
+
+
 ### Walkthrough
 1.   
