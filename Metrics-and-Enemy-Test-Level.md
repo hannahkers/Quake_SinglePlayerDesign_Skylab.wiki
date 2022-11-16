@@ -1,3 +1,7 @@
+# Overview  
+This page contains metrics created through in-engine testing. I made an open playground level and added hallways, rooms, and cover to test the feel of the engine. After setting the metrics I liked, I created a space to test combat interactions.  
+
+## Metrics  
 1. How many Quake units for your narrowest path you want to use?
 1. How wide is the standard path?
 1. How wide are standard doorways?
@@ -11,3 +15,5 @@
 1. How tall are ceilings in a confined hallway / small room?
 1. How long is a short hallway / small room?
 1. How long is a long hallway / big room?
+
+## Playground Screenshots
