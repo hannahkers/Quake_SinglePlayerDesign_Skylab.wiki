@@ -1,1 +1,13 @@
-wip
+1. How many Quake units for your narrowest path you want to use?
+1. How wide is the standard path?
+1. How wide are standard doorways?
+1. What is the height and width of standard cover?
+1. How tall is a standard jump up?
+1. How far is a standard jump forward (should feel natural and easy)
+1. How far is a difficult jump forward (used sparingly or never)
+1. How tall is your stair step height? The player should be able to run up it and it should look correct.
+1. How steep of a walkable ramp do you want to use?
+1. How tall are ceilings in a basic hallway / room?
+1. How tall are ceilings in a confined hallway / small room?
+1. How long is a short hallway / small room?
+1. How long is a long hallway / big room?
