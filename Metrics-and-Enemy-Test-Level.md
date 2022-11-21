@@ -25,4 +25,5 @@ This page contains metrics created through in-engine testing. I made an open pla
 1. Make sure you understand the types of attacks the enemy has and it's relative difficulty, strengths and weaknesses.
 1. Ensure it makes sense for the archetype you chose.
 
-## Playground Screenshots
+## Playground Screenshots  
+![image](https://user-images.githubusercontent.com/92752125/203167113-7af96378-21ca-455d-b668-4a16e76b7948.png)  
