@@ -8,8 +8,8 @@ This page contains metrics created through in-engine testing. I made an open pla
 **1. Standard Cover:** 64 x 64 units  
 **1. Standard Vertical Jump:** 32 units  
 **1. Standard Forward Jump:** 128 units  
-**1. Difficult Forward Jump:** 192 units
-**1. Stair Step Height:**  8 units
+**1. Difficult Forward Jump:** 192 units  
+**1. Stair Step Height:**  8 units  
 **1. Ramp Angle:** 35°  
 **1. Standard Ceiling Height:** 184 units  
 **1. Confined Ceiling Height:** 104 units  
