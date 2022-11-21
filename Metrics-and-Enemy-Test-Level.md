@@ -26,4 +26,4 @@ This page contains metrics created through in-engine testing. I made an open pla
 1. Ensure it makes sense for the archetype you chose.
 
 ## Playground Screenshots  
-![image](https://user-images.githubusercontent.com/92752125/203167113-7af96378-21ca-455d-b668-4a16e76b7948.png)  
+![image](https://user-images.githubusercontent.com/92752125/203167162-6f4edddb-6bb5-4386-b651-d05315087def.png)
