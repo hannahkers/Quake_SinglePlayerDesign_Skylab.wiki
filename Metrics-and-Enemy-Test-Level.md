@@ -11,7 +11,7 @@ This page contains metrics created through in-engine testing. I made an open pla
 **7. Difficult Forward Jump:** 192 units  
 **8. Stair Step Height:**  8 units  
 **9. Ramp Angle:** 35°  
-**10. Standard Ceiling Height:** 184 units  
+**10. Standard Ceiling Height:** 192 units  
 **11. Confined Ceiling Height:** 104 units  
 **12. Short Hallway Length:** 448 units  
 **13. Long Hall Length:** 708 units  
