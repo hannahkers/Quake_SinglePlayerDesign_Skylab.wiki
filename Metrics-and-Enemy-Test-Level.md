@@ -2,19 +2,19 @@
 This page contains metrics created through in-engine testing. I made an open playground level and added hallways, rooms, and cover to test the feel of the engine. After setting the metrics I liked, I created a space to test combat interactions.  
 
 ## Metrics  
-1. Narrow Path: 64 units  
-1. Standard Path: 192 units  
-1. Doorway: 128 units  
-1. Standard Cover: 64 x 64 units  
-1. Standard Vertical Jump: 32 units  
-1. Standard Forward Jump: 128 units  
-1. Difficult Forward Jump: 192 units
-1. Stair Step Height:  8 units
-1. Ramp Angle: 35°  
-1. Standard Ceiling Height: 184 units  
-1. Confined Ceiling Height: 104 units  
-1. Short Hallway Length: 448 units  
-1. Long Hall Length:  708 units  
+**1. Narrow Path:** 64 units  
+**1. Standard Path:** 192 units  
+**1. Doorway:** 128 units  
+**1. Standard Cover:** 64 x 64 units  
+**1. Standard Vertical Jump:** 32 units  
+**1. Standard Forward Jump:** 128 units  
+**1. Difficult Forward Jump:** 192 units
+**1. Stair Step Height:**  8 units
+**1. Ramp Angle:** 35°  
+**1. Standard Ceiling Height:** 184 units  
+**1. Confined Ceiling Height:** 104 units  
+**1. Short Hallway Length:** 448 units  
+**1. Long Hall Length:** 708 units  
 
 ## Enemy Testing
 
