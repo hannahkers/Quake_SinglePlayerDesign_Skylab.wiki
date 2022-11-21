@@ -18,12 +18,7 @@ This page contains metrics created through in-engine testing. I made an open pla
 
 ## Enemy Testing
 
-1. Create a button or trigger that spawns the enemy.
-1. Test the enemy in confined spaces. Test the enemy on elevated platforms. Test the enemy at range and up close.
-1. Test the enemy in a group.
-1. What type of geometry and layouts are best for the enemy?
-1. Make sure you understand the types of attacks the enemy has and it's relative difficulty, strengths and weaknesses.
-1. Ensure it makes sense for the archetype you chose.
+For monster testing, I created an arena within my playground map to produce different monster encounter scenarios. The goal of these tests were to provide a better understanding of the enemy types and the ideal encounters with them and the player. 
 
 ## Playground Screenshots  
 ![image](https://user-images.githubusercontent.com/92752125/203167162-6f4edddb-6bb5-4386-b651-d05315087def.png)
