@@ -12,5 +12,4 @@ The last thing I did was add the roof to finish out the greybox.
 ## Video Walkthrough
 Click the thumbnail below to check out the walkthrough! 
 
-
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=MMqavtbMNL0)](https://www.youtube.com/watch?v=MMqavtbMNL0)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/_TAY-U9eACg)
