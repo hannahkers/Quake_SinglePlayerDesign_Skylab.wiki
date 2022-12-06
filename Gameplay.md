@@ -7,4 +7,5 @@
 ![image](https://user-images.githubusercontent.com/92752125/205999729-499afd8e-3a86-42d8-9f2e-388c6e735fa8.png)  
 
 
-## Video Walkthrough 
+## Video Walkthrough
+Check out the video walkthrough [here](https://www.youtube.com/watch?v=pOjAsGLqZzQ)! 
