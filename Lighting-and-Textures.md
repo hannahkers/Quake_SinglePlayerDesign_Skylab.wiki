@@ -5,6 +5,5 @@ After finishing the greybox of the level and adding in all interactions, I began
 ### Before
 ![Screenshot_20221209_013812](https://user-images.githubusercontent.com/92752125/206783570-f5d9867b-f0a7-473b-b71e-ec59d6343913.png)  
 ![Screenshot_20221209_013150](https://user-images.githubusercontent.com/92752125/206783575-18c30bbe-74ad-4b00-b8c0-7291b8e4babe.png)  
-![Screenshot_20221209_013246](https://user-images.githubusercontent.com/92752125/206783576-e86084b2-a990-49ce-b7d6-9b01ea483575.png)  
 ![Screenshot_20221209_013444](https://user-images.githubusercontent.com/92752125/206783578-38fcc7d8-31c5-4b99-bba6-55ee6b692598.png)  
 ![Screenshot_20221209_013727](https://user-images.githubusercontent.com/92752125/206783579-78c61f9b-c3d9-44cd-a0fc-7c2543709f82.png)  
