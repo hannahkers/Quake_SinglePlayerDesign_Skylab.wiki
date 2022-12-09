@@ -5,5 +5,7 @@ I was able to have a group of playtesters play through my level and give feedbac
 ### Incoming Changes
 * Updating the player start to be more interesting and to fit the theme more.
 * Add a couple more ammo pickups so the player does not run out 
-* Make the ending button more obvious for the player (textures will help with this), also have the end button appear only after the boss has been defeated.   
+* Make the ending button more obvious for the player (textures will help with this), also have the end button appear only after the boss has been defeated.  
+
+   
 View the complete results [here](https://github.com/hannahkers/Quake-Singleplayer-Map/files/10196927/Playtest1Feedback.pdf).
