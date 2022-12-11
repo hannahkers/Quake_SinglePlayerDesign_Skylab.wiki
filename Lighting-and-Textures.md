@@ -3,7 +3,14 @@ After finishing the greybox of the level and adding in all interactions, I began
 
 ## Screenshots
 ### Before
-![Screenshot_20221209_013812](https://user-images.githubusercontent.com/92752125/206783570-f5d9867b-f0a7-473b-b71e-ec59d6343913.png)  
-![Screenshot_20221209_013150](https://user-images.githubusercontent.com/92752125/206783575-18c30bbe-74ad-4b00-b8c0-7291b8e4babe.png)  
-![Screenshot_20221209_013444](https://user-images.githubusercontent.com/92752125/206783578-38fcc7d8-31c5-4b99-bba6-55ee6b692598.png)  
-![Screenshot_20221209_013727](https://user-images.githubusercontent.com/92752125/206783579-78c61f9b-c3d9-44cd-a0fc-7c2543709f82.png)  
+![2ndRoomBefore](https://user-images.githubusercontent.com/92752125/206783570-f5d9867b-f0a7-473b-b71e-ec59d6343913.png)  
+![StartBefore](https://user-images.githubusercontent.com/92752125/206783575-18c30bbe-74ad-4b00-b8c0-7291b8e4babe.png)  
+![3rdRoomBefore](https://user-images.githubusercontent.com/92752125/206783578-38fcc7d8-31c5-4b99-bba6-55ee6b692598.png)  
+![BossRoomBefore](https://user-images.githubusercontent.com/92752125/206783579-78c61f9b-c3d9-44cd-a0fc-7c2543709f82.png)  
+
+### After  
+![2ndRoomAfter](https://user-images.githubusercontent.com/92752125/206889370-324ac0ee-06a3-400d-b4e4-6f7eebdbcb1d.png)  
+![StartAfter](https://user-images.githubusercontent.com/92752125/206889374-dcbbd628-2819-420d-9196-d39fcbc25890.png)  
+![3rdRoomAfter](https://user-images.githubusercontent.com/92752125/206889378-6a2aa73c-a0a8-4335-8adb-c6b87a7fbace.png)
+![BossRoomAfter](https://user-images.githubusercontent.com/92752125/206889409-8879de3f-7759-45af-9b59-e1f6f5051965.png)
+
