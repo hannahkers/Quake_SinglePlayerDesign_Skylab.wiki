@@ -1,6 +1,9 @@
 ## Creating a Theme
 * The first step in creating this single player map is establishing a theme. With a solid theme in place I can create interesting storytelling within the enviornment. To get started with this, I researched wads and created my own custom wad to keep the textures together.  
-* I wanted to mix a concrete look with a tech look for a Star Wars-esque feel to the level.
+* I wanted to mix a concrete look with a tech look for a Star Wars-esque feel to the level.  
+* Name Ideas:
+> Singularity Now  
+> Interstellar Systems
   
 
 ## Custom WAD
