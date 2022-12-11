@@ -10,5 +10,5 @@ I was able to have a group of playtesters play through my level and give feedbac
 View the complete results [here](https://github.com/hannahkers/Quake-Singleplayer-Map/files/10196927/Playtest1Feedback.pdf).  
 
 ## Playtest 2: 12/13/22  
-### Incoming Changes
+### Key Takeaways
 * 
