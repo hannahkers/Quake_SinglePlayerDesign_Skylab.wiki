@@ -13,4 +13,4 @@ View the complete results [here](https://github.com/hannahkers/Quake-Singleplaye
 ### Key Takeaways
 * 
 
-View the complete results [here](https://
+View the complete results [here](https://github.com/hannahkers/Quake_SinglePlayerDesign_Skylab/files/10231411/Playtest2Feedback.pdf).
